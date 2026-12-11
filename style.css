@@ -31,3 +31,7 @@ button,.primary { display:inline-flex; align-items:center; justify-content:cente
 footer { border-top:1px solid var(--line); padding:1.4rem 0 2rem; font-size:.85rem; color:var(--muted) } footer .wordmark { font-size:1.45rem }
 .sr { position:absolute; clip-path:inset(50%); overflow:hidden; width:1px; height:1px; white-space:nowrap }
 @media (max-width:720px) { .hero,.workspace { grid-template-columns:minmax(0,1fr); gap:1.6rem } .hero { padding:1.8rem 0 } .hero-text { order:1 } .painting img { height:150px } .workspace { padding:1.8rem 0 } nav { gap:1rem } .bar { min-height:55px } .intro { margin:.65rem 0 1rem } }
+
+.live-box { background:var(--card); padding:1rem; border:1px solid var(--line); border-radius:7px }
+.live-box .actions { gap:.5rem; margin:.65rem 0 } .live-box .small { margin:.35rem 0 .65rem }
+.live-box summary { cursor:pointer; font-size:.85rem; color:var(--muted) }

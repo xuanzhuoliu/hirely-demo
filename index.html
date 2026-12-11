@@ -7,8 +7,8 @@
   <meta name="description" content="Explore research internship posts, read related papers and edit a source-based outreach email with a fictional applicant.">
   <title>Hirely · Research internships</title>
   <link rel="icon" href="data:,">
-  <link rel="stylesheet" href="./style.css">
-  <script type="module" src="./app.js"></script>
+  <link rel="stylesheet" href="./style.css?v=2">
+  <script type="module" src="./app.js?v=2"></script>
 </head>
 <body>
   <a class="skip" href="#workspace">Skip to workspace</a>
@@ -29,7 +29,16 @@
     <noscript>This interactive demo requires JavaScript.</noscript>
     <div class="workspace" id="workspace">
       <section aria-labelledby="posts-title"><h2 id="posts-title">Hiring posts</h2>
-        <p class="caption">Collected December 10, 2026. Check the source for current availability.</p>
+        <p class="caption">Check current employer openings or choose a saved research post below.</p>
+        <div class="live-box">
+          <label for="live-roles"><strong>Live employer internships</strong></label>
+          <p class="small" id="live-status" role="status">Checking employer boards…</p>
+          <select id="live-roles" disabled><option>Loading openings…</option></select>
+          <div class="actions"><button id="use-live" type="button" disabled>Use this opening</button>
+          <button id="refresh-live" type="button">Refresh now</button></div>
+          <details><summary>Source checks</summary><ul id="live-checks" class="small"></ul></details>
+        </div>
+        <p class="caption">Saved research posts · December 10, 2026</p>
         <fieldset class="role-list" id="roles"><legend class="sr">Choose a hiring post</legend></fieldset>
         <div class="post-detail" id="post-detail"></div>
       </section>
