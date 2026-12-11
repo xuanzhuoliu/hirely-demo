@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f4ec">
+  <meta name="description" content="Explore research internship posts, read related papers and edit a source-based outreach email with a fictional applicant.">
+  <title>Hirely · Research internships</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="./style.css">
+  <script type="module" src="./app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#workspace">Skip to workspace</a>
+  <header class="masthead"><div class="bar wrap">
+    <a class="wordmark" href="./" aria-label="Hirely home">Hirely<span aria-hidden="true"></span></a>
+    <nav aria-label="Main navigation"><a href="#workspace">Opportunities</a><a href="#compose">Draft email</a></nav>
+  </div></header>
+  <main class="wrap">
+    <section class="hero" aria-labelledby="heading">
+      <div class="hero-text"><p class="kicker">CS146S · Interactive demo</p>
+        <h1 id="heading">Research internships</h1>
+        <p class="intro">Choose a hiring post and a paper, then use a sample résumé to write to the research team.</p>
+        <a class="primary" href="#workspace">Explore opportunities <span aria-hidden="true">↓</span></a>
+      </div>
+      <div class="painting"><img src="./assets/coastal-path.jpg" width="1672" height="941" alt="Oil painting of a winding coastal path beside a blue-green sea"></div>
+    </section>
+
+    <noscript>This interactive demo requires JavaScript.</noscript>
+    <div class="workspace" id="workspace">
+      <section aria-labelledby="posts-title"><h2 id="posts-title">Hiring posts</h2>
+        <p class="caption">Collected December 10, 2026. Check the source for current availability.</p>
+        <fieldset class="role-list" id="roles"><legend class="sr">Choose a hiring post</legend></fieldset>
+        <div class="post-detail" id="post-detail"></div>
+      </section>
+
+      <section id="compose" aria-labelledby="sources-title"><h2 id="sources-title">Build your email</h2>
+        <p class="caption">Choose the sources you want to discuss with this team.</p>
+        <div class="sheet">
+          <label for="paper">Related paper</label>
+          <select id="paper"></select>
+          <div class="paper-info"><p id="paper-by" class="small"></p><p id="paper-summary"></p>
+          <a id="paper-link" target="_blank" rel="noreferrer">Read on arXiv ↗</a></div>
+          <hr>
+          <label for="evidence">Résumé evidence</label>
+          <p class="small profile">Avery Park · M.S. student in robotics · Fictional applicant</p>
+          <select id="evidence"></select>
+          <blockquote id="quote"></blockquote>
+          <button type="button" class="primary" id="make">Draft an email <span aria-hidden="true">→</span></button>
+        </div>
+      </section>
+    </div>
+
+    <section id="editor" class="editor" aria-labelledby="draft-title" hidden>
+      <div class="draft-head"><div><p class="kicker" id="draft-org"></p>
+        <h2 id="draft-title" tabindex="-1">English cold email</h2></div>
+        <span class="small" role="status" id="status"></span></div>
+      <label for="subject">Subject</label><input id="subject" type="text" maxlength="240">
+      <label for="body">Message</label><textarea id="body" rows="13" maxlength="12000" spellcheck="true"></textarea>
+      <div class="actions"><button type="button" id="copy" class="primary">Copy email</button>
+      <button type="button" id="download">Download .txt</button></div>
+      <p class="small">Edits stay in this browser. You decide what to send.</p>
+    </section>
+  </main>
+  <footer class="wrap"><span class="wordmark">Hirely<span aria-hidden="true"></span></span><span>CS146S course project</span></footer>
+</body>
+</html>
